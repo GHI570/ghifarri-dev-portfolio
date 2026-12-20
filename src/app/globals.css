@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* 60-30-10 Deep Blue & Warm Yellow tokens exported from FigCraft */
+@theme static {
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F9;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475569;
+  --color-primary: #1E3A8A;
+  --color-primary-soft: #DBEAFE;
+  --color-border: rgba(15, 23, 42, 0.10);
+  --color-ink-on-dark: #F8FAFC;
+  --color-ink-on-dark-muted: #CBD5E1;
+  --color-border-on-dark: rgba(248, 250, 252, 0.10);
+  --color-accent: #F59E0B;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif-brand: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-serif-brand {
+  font-family: var(--font-serif-brand);
+}
